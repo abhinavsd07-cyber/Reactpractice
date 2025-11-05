@@ -1,0 +1,93 @@
+<div className="container">
+        <div className="row g-3 mt-3">
+          <div className="col-12 col-md-6 col-lg-4 col-xl-2">
+            {" "}
+            <Card style={{ width: "auto" }}>
+              <Card.Img variant="top" src="https://i.pinimg.com/736x/ca/70/7f/ca707f4dcc42473743fb1d65e3d12e45.jpg" />
+              <Card.Body>
+                <Card.Title>Laptop</Card.Title>
+                <Card.Text>
+                  Some quick example text to build on the card title and make up the
+                  bulk of the card's content.
+                </Card.Text>
+                <Button variant="primary">Go somewhere</Button>
+              </Card.Body>
+            </Card>
+          </div>
+          <div className="col-12 col-md-6 col-lg-4 col-xl-2">
+            {" "}
+            <Card style={{ width: "auto" }}>
+              <Card.Img variant="top" src="https://i.pinimg.com/736x/77/bb/58/77bb584d7313eb31d40afa9a76b3c8d9.jpg" />
+              <Card.Body>
+                <Card.Title>Smart Phone</Card.Title>
+                <Card.Text>
+                  Some quick example text to build on the card title and make up the
+                  bulk of the card's content.
+                </Card.Text>
+                <Button variant="primary">Go somewhere</Button>
+              </Card.Body>
+            </Card>
+          </div>
+          <div className="col-12 col-md-6 col-lg-4 col-xl-2">
+            {" "}
+            <Card style={{ width: "auto" }}>
+              <Card.Img variant="top" src="https://i.pinimg.com/736x/6e/79/b0/6e79b09bfbb9ed0fc58ac5875648c0dd.jpg" />
+              <Card.Body>
+                <Card.Title>Ear pod</Card.Title>
+                <Card.Text>
+                  Some quick example text to build on the card title and make up the
+                  bulk of the card's content.
+                </Card.Text>
+                <Button variant="primary">Go somewhere</Button>
+              </Card.Body>
+            </Card>
+            
+          </div>
+
+          <div className="col-12 col-md-6 col-lg-4 col-xl-2">
+            {" "}
+            <Card style={{ width: "auto" }}>
+              <Card.Img variant="top" src="https://i.pinimg.com/736x/56/ba/83/56ba83a4120c89af29b2d556da67b122.jpg" />
+              <Card.Body>
+                <Card.Title>Head phone</Card.Title>
+                <Card.Text>
+                  Some quick example text to build on the card title and make up the
+                  bulk of the card's content.
+                </Card.Text>
+                <Button variant="primary">Go somewhere</Button>
+              </Card.Body>
+            </Card>
+            
+          </div>
+          <div className="col-12 col-md-6 col-lg-4 col-xl-2">
+            {" "}
+            <Card style={{ width: "auto" }}>
+              <Card.Img variant="top" src="https://i.pinimg.com/736x/c2/cb/3c/c2cb3c24007fb8312da7254d63832ca1.jpg" />
+              <Card.Body>
+                <Card.Title>Speaker</Card.Title>
+                <Card.Text>
+                  Some quick example text to build on the card title and make up the
+                  bulk of the card's content.
+                </Card.Text>
+                <Button variant="primary">Go somewhere</Button>
+              </Card.Body>
+            </Card>
+            
+          </div>
+          <div className="col-12 col-md-6 col-lg-4 col-xl-2">
+            {" "}
+            <Card style={{ width: "auto" }}>
+              <Card.Img variant="top" src="https://i.pinimg.com/1200x/72/40/a7/7240a7ffe87560b832c3bd5ec7331f6f.jpg" />
+              <Card.Body>
+                <Card.Title>Tv</Card.Title>
+                <Card.Text>
+                  Some quick example text to build on the card title and make up the
+                  bulk of the card's content.
+                </Card.Text>
+                <Button variant="primary">Go somewhere</Button>
+              </Card.Body>
+            </Card>
+            
+          </div>
+        </div>
+    </div>
